@@ -1,0 +1,1 @@
+module.exports = 'Your chat bot personality';

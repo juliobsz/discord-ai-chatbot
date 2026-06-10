@@ -1,0 +1,18 @@
+{
+  "name": "ai-chatbot",
+  "version": "1.0.0",
+  "description": "AI Chat Bot.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "author": "Julio Barbosa <juliobrsouza@outlook.com>",
+  "license": "LGPL-3.0-only",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.5",
+    "mongoose": "^8.2.0",
+    "openai": "^4.28.0"
+  }
+}
